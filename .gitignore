@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.wav
+*.flac
+*.mp3
+*.npz
+*.onnx
+*.th
+*.pkl
+models/
+cache/
+sep/

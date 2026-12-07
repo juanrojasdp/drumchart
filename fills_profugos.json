@@ -1,0 +1,65 @@
+{
+ "_doc": "Prófugos: correcciones del baterista y compases por regla (4/4, slot=4*(tiempo-1)+{0,e,&,a})",
+ "1": {
+  "hands": {
+   "0": [
+    "CR"
+   ],
+   "14": [
+    "SD"
+   ],
+   "15": [
+    "SD"
+   ]
+  },
+  "feet": {
+   "0": [
+    "BD"
+   ]
+  },
+  "src": "user: negra de bombo+crash y dos semicorcheas de redoblante como anacrusa"
+ },
+ "125": {
+  "hands": {},
+  "feet": {
+   "0": [
+    "BD"
+   ]
+  },
+  "grace": {
+   "0": 3
+  },
+  "grace_inst": {
+   "0": "FT"
+  },
+  "src": "user: parón — negra de bombo con apoyatura de 3 en el tom de piso, silencio el resto"
+ },
+ "177": {
+  "hands": {
+   "0": [
+    "CR"
+   ],
+   "14": [
+    "SD"
+   ],
+   "15": [
+    "SD"
+   ]
+  },
+  "feet": {
+   "0": [
+    "BD"
+   ]
+  },
+  "src": "user: igual al compás 1 (negra bombo+crash, dos semicorcheas de redoblante)"
+ },
+ "178": {
+  "hands": {},
+  "feet": {
+   "0": [
+    "BD"
+   ]
+  },
+  "src": "user: última negra de bombo sola"
+ }
+}

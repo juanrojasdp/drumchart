@@ -1,0 +1,886 @@
+{
+ "_doc": "Mi Generación (4/4, 16 semicorcheas por compás: slot = 4*(tiempo-1) + {0:'', 1:'e', 2:'&', 3:'a'}). Rejilla variable (sin click). conf: alta/media/baja.",
+ "10": {
+  "hands": {
+   "12": [
+    "SD"
+   ]
+  },
+  "feet": {
+   "10": [
+    "BD"
+   ],
+   "14": [
+    "BD"
+   ]
+  },
+  "grace": {
+   "12": 1
+  },
+  "conf": "alta",
+  "src": "user: solo bombo y redoblante, redoblante con flam (detector nuevo lo confirma)"
+ },
+ "26": {
+  "hands": {
+   "0": [
+    "HH"
+   ],
+   "2": [
+    "HH"
+   ],
+   "4": [
+    "HH",
+    "SD"
+   ],
+   "6": [
+    "HH"
+   ],
+   "8": [
+    "HH"
+   ],
+   "10": [
+    "HH"
+   ],
+   "12": [
+    "SD"
+   ],
+   "14": [
+    "SD"
+   ],
+   "15": [
+    "SD"
+   ]
+  },
+  "feet": {
+   "0": [
+    "BD"
+   ],
+   "2": [
+    "BD"
+   ],
+   "6": [
+    "BD"
+   ],
+   "8": [
+    "BD"
+   ],
+   "10": [
+    "BD"
+   ]
+  },
+  "conf": "alta",
+  "src": "user: los 3 golpes en redoblante"
+ },
+ "42": {
+  "hands": {
+   "2": [
+    "SD"
+   ],
+   "4": [
+    "SD"
+   ],
+   "7": [
+    "SD"
+   ],
+   "8": [
+    "SD"
+   ],
+   "10": [
+    "SD"
+   ],
+   "12": [
+    "SD"
+   ],
+   "13": [
+    "SD"
+   ],
+   "14": [
+    "FT"
+   ]
+  },
+  "feet": {
+   "6": [
+    "BD"
+   ]
+  },
+  "conf": "alta",
+  "src": "user: todo redoblante salvo la última corchea (tom); golpe de redoblante en el 4"
+ },
+ "50": {
+  "hands": {
+   "0": [
+    "RB"
+   ],
+   "2": [
+    "R"
+   ],
+   "4": [
+    "RB",
+    "SD"
+   ],
+   "6": [
+    "R"
+   ],
+   "8": [
+    "RB"
+   ],
+   "11": [
+    "SD"
+   ],
+   "12": [
+    "SD"
+   ],
+   "13": [
+    "SD"
+   ],
+   "14": [
+    "SD"
+   ],
+   "15": [
+    "SD"
+   ]
+  },
+  "feet": {
+   "2": [
+    "BD"
+   ],
+   "10": [
+    "BD"
+   ]
+  },
+  "conf": "media",
+  "src": "user: no es parada, el ritmo sigue + semicorcheas de redoblante al final"
+ },
+ "58": {
+  "hands": {
+   "0": [
+    "SD"
+   ],
+   "2": [
+    "SD"
+   ],
+   "4": [
+    "HT"
+   ],
+   "5": [
+    "SD"
+   ],
+   "7": [
+    "SD"
+   ]
+  },
+  "feet": {},
+  "tup": {
+   "1": {
+    "grid": "8t",
+    "hands": {
+     "0": [
+      "SD"
+     ],
+     "1": [
+      "SD"
+     ],
+     "2": [
+      "SD"
+     ],
+     "3": [
+      "SD"
+     ],
+     "4": [
+      "SD"
+     ],
+     "5": [
+      "SD"
+     ]
+    }
+   }
+  },
+  "conf": "media",
+  "src": "auto (test de rejilla: 2ª mitad en tresillos de corchea) tras corrección del usuario"
+ },
+ "59": {
+  "hands": {
+   "0": [
+    "CR"
+   ],
+   "2": [
+    "HH"
+   ],
+   "4": [
+    "HH"
+   ],
+   "6": [
+    "HH"
+   ],
+   "8": [
+    "HH",
+    "SD"
+   ],
+   "10": [
+    "HH"
+   ],
+   "12": [
+    "HH"
+   ],
+   "14": [
+    "HH"
+   ]
+  },
+  "feet": {
+   "0": [
+    "BD"
+   ],
+   "6": [
+    "BD"
+   ]
+  },
+  "conf": "alta",
+  "src": "user: crash solo en el 1, HH cerrado en corcheas; bombos detectados"
+ },
+ "60": {
+  "hands": {
+   "0": [
+    "HH"
+   ],
+   "2": [
+    "HH"
+   ],
+   "4": [
+    "HH"
+   ],
+   "6": [
+    "HH",
+    "SD"
+   ],
+   "8": [
+    "HH"
+   ],
+   "10": [
+    "HH"
+   ],
+   "12": [
+    "HH"
+   ],
+   "14": [
+    "HH"
+   ]
+  },
+  "feet": {
+   "2": [
+    "BD"
+   ],
+   "6": [
+    "BD"
+   ],
+   "8": [
+    "BD"
+   ]
+  },
+  "conf": "alta",
+  "src": "user + auto"
+ },
+ "61": {
+  "hands": {
+   "0": [
+    "HH"
+   ],
+   "2": [
+    "HH"
+   ],
+   "4": [
+    "HH"
+   ],
+   "6": [
+    "HH"
+   ],
+   "8": [
+    "HH",
+    "SD"
+   ],
+   "10": [
+    "HH"
+   ],
+   "12": [
+    "HH"
+   ],
+   "14": [
+    "HH"
+   ]
+  },
+  "feet": {
+   "0": [
+    "BD"
+   ],
+   "6": [
+    "BD"
+   ],
+   "8": [
+    "BD"
+   ]
+  },
+  "conf": "alta",
+  "src": "user + auto"
+ },
+ "62": {
+  "hands": {
+   "0": [
+    "HH"
+   ],
+   "2": [
+    "HH"
+   ],
+   "4": [
+    "HH"
+   ],
+   "6": [
+    "HH"
+   ],
+   "8": [
+    "HH"
+   ],
+   "10": [
+    "SD"
+   ],
+   "11": [
+    "SD"
+   ],
+   "12": [
+    "SD"
+   ],
+   "13": [
+    "SD"
+   ],
+   "14": [
+    "SD"
+   ],
+   "15": [
+    "SD"
+   ]
+  },
+  "feet": {
+   "0": [
+    "BD"
+   ],
+   "4": [
+    "BD"
+   ]
+  },
+  "conf": "alta",
+  "src": "user: redoble todo en redoblante con crescendo"
+ },
+ "78": {
+  "hands": {
+   "2": [
+    "CR"
+   ],
+   "4": [
+    "SD"
+   ],
+   "8": [
+    "FT"
+   ],
+   "9": [
+    "HT"
+   ],
+   "10": [
+    "FT"
+   ],
+   "12": [
+    "SD"
+   ],
+   "14": [
+    "SD"
+   ],
+   "15": [
+    "SD"
+   ]
+  },
+  "feet": {
+   "2": [
+    "BD"
+   ]
+  },
+  "conf": "media",
+  "src": "auto"
+ },
+ "94": {
+  "hands": {
+   "2": [
+    "SD"
+   ],
+   "3": [
+    "SD"
+   ],
+   "4": [
+    "SD"
+   ],
+   "6": [
+    "SD"
+   ],
+   "8": [
+    "SD"
+   ],
+   "9": [
+    "SD"
+   ],
+   "10": [
+    "HT"
+   ],
+   "12": [
+    "SD"
+   ],
+   "13": [
+    "HT"
+   ],
+   "14": [
+    "FT"
+   ]
+  },
+  "feet": {},
+  "conf": "media",
+  "src": "auto"
+ },
+ "102": {
+  "hands": {
+   "0": [
+    "RB"
+   ],
+   "2": [
+    "R"
+   ],
+   "4": [
+    "RB",
+    "SD"
+   ],
+   "6": [
+    "R"
+   ],
+   "8": [
+    "RB"
+   ],
+   "10": [
+    "R"
+   ],
+   "12": [
+    "SD",
+    "CR"
+   ],
+   "14": [
+    "CR"
+   ]
+  },
+  "feet": {
+   "2": [
+    "BD"
+   ],
+   "10": [
+    "BD"
+   ],
+   "14": [
+    "BD"
+   ]
+  },
+  "conf": "baja",
+  "src": "auto; por analogía con c.50 el groove sigue (revisar)"
+ },
+ "110": {
+  "hands": {},
+  "feet": {},
+  "tup": {
+   "0": {
+    "grid": "4t",
+    "hands": {
+     "0": [
+      "SD"
+     ],
+     "1": [
+      "SD"
+     ],
+     "2": [
+      "SD"
+     ]
+    },
+    "feet": {
+     "0": [
+      "BD"
+     ]
+    }
+   },
+   "1": {
+    "grid": "4t",
+    "hands": {
+     "0": [
+      "SD"
+     ],
+     "1": [
+      "SD"
+     ],
+     "2": [
+      "SD"
+     ]
+    }
+   }
+  },
+  "conf": "media",
+  "src": "user: tresillo de negra (tocado tarde; el test de rejilla no lo detecta)"
+ },
+ "126": {
+  "hands": {},
+  "feet": {},
+  "tup": {
+   "0": {
+    "grid": "4t",
+    "hands": {
+     "0": [
+      "R"
+     ],
+     "1": [
+      "SD"
+     ],
+     "2": [
+      "SD"
+     ]
+    },
+    "feet": {
+     "0": [
+      "BD"
+     ]
+    }
+   },
+   "1": {
+    "grid": "4t",
+    "hands": {
+     "0": [
+      "SD"
+     ],
+     "1": [
+      "SD"
+     ],
+     "2": [
+      "SD"
+     ]
+    },
+    "feet": {
+     "2": [
+      "BD"
+     ]
+    }
+   }
+  },
+  "conf": "alta",
+  "src": "user + test de rejilla: tresillos de negra"
+ },
+ "127": {
+  "hands": {
+   "0": [
+    "CR"
+   ],
+   "2": [
+    "HH"
+   ],
+   "4": [
+    "HH"
+   ],
+   "6": [
+    "HH"
+   ],
+   "8": [
+    "HH",
+    "SD"
+   ],
+   "10": [
+    "HH"
+   ],
+   "12": [
+    "HH"
+   ],
+   "14": [
+    "HH"
+   ]
+  },
+  "feet": {
+   "0": [
+    "BD"
+   ],
+   "6": [
+    "BD"
+   ]
+  },
+  "conf": "alta",
+  "src": "user (igual que el 1er break)"
+ },
+ "128": {
+  "hands": {
+   "0": [
+    "HH"
+   ],
+   "2": [
+    "HH"
+   ],
+   "4": [
+    "HH"
+   ],
+   "6": [
+    "HH",
+    "SD"
+   ],
+   "8": [
+    "HH"
+   ],
+   "10": [
+    "HH"
+   ],
+   "12": [
+    "HH"
+   ],
+   "14": [
+    "HH"
+   ]
+  },
+  "feet": {
+   "6": [
+    "BD"
+   ],
+   "8": [
+    "BD"
+   ]
+  },
+  "conf": "alta",
+  "src": "user + auto"
+ },
+ "129": {
+  "hands": {
+   "0": [
+    "HH"
+   ],
+   "2": [
+    "HH"
+   ],
+   "4": [
+    "HH"
+   ],
+   "6": [
+    "HH"
+   ],
+   "8": [
+    "HH",
+    "SD"
+   ],
+   "10": [
+    "HH"
+   ],
+   "12": [
+    "HH"
+   ],
+   "14": [
+    "HH"
+   ]
+  },
+  "feet": {
+   "0": [
+    "BD"
+   ],
+   "6": [
+    "BD"
+   ]
+  },
+  "conf": "alta",
+  "src": "user + auto"
+ },
+ "130": {
+  "hands": {
+   "0": [
+    "HH"
+   ],
+   "2": [
+    "HH"
+   ],
+   "4": [
+    "HH"
+   ],
+   "6": [
+    "SD"
+   ],
+   "8": [
+    "SD"
+   ],
+   "10": [
+    "SD"
+   ],
+   "11": [
+    "SD"
+   ],
+   "12": [
+    "SD"
+   ],
+   "13": [
+    "SD"
+   ],
+   "14": [
+    "SD"
+   ],
+   "15": [
+    "SD"
+   ]
+  },
+  "feet": {},
+  "conf": "alta",
+  "src": "auto (verificado), HH antes del redoble"
+ },
+ "138": {
+  "hands": {
+   "0": [
+    "HO"
+   ],
+   "4": [
+    "HO",
+    "SD"
+   ],
+   "8": [
+    "HO"
+   ],
+   "12": [
+    "HO",
+    "SD"
+   ],
+   "15": [
+    "FT"
+   ]
+  },
+  "feet": {
+   "0": [
+    "BD"
+   ],
+   "2": [
+    "BD"
+   ],
+   "6": [
+    "BD"
+   ],
+   "8": [
+    "BD"
+   ],
+   "10": [
+    "BD"
+   ],
+   "14": [
+    "BD"
+   ]
+  },
+  "conf": "media",
+  "src": "auto"
+ },
+ "146": {
+  "hands": {
+   "0": [
+    "CR"
+   ],
+   "12": [
+    "SD"
+   ],
+   "14": [
+    "HT"
+   ],
+   "15": [
+    "FT"
+   ]
+  },
+  "feet": {
+   "6": [
+    "BD"
+   ]
+  },
+  "conf": "media",
+  "src": "auto"
+ },
+ "152": {
+  "hands": {
+   "0": [
+    "HO"
+   ],
+   "6": [
+    "CR"
+   ],
+   "8": [
+    "SD",
+    "CR"
+   ],
+   "10": [
+    "HT"
+   ],
+   "12": [
+    "FT"
+   ]
+  },
+  "feet": {
+   "6": [
+    "BD"
+   ],
+   "14": [
+    "BD"
+   ]
+  },
+  "conf": "media",
+  "src": "auto + revisión de tiempos (ritardando final)"
+ },
+ "118": {
+  "hands": {
+   "0": [
+    "R",
+    "SD"
+   ]
+  },
+  "feet": {
+   "0": [
+    "BD"
+   ]
+  },
+  "tup": {
+   "0": {
+    "grid": "8t",
+    "hands": {
+     "0": [
+      "R",
+      "SD"
+     ],
+     "4": [
+      "SD"
+     ],
+     "5": [
+      "SD"
+     ]
+    },
+    "feet": {
+     "0": [
+      "BD"
+     ]
+    }
+   },
+   "1": {
+    "grid": "8t",
+    "hands": {
+     "0": [
+      "SD"
+     ],
+     "1": [
+      "SD"
+     ],
+     "2": [
+      "SD"
+     ],
+     "3": [
+      "SD"
+     ],
+     "4": [
+      "FT"
+     ],
+     "5": [
+      "SD"
+     ]
+    }
+   }
+  },
+  "conf": "alta",
+  "src": "user + test de rejilla: tresillos de corchea"
+ }
+}

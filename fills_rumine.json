@@ -1,0 +1,316 @@
+{
+ "_doc": "R U Mine: correcciones del baterista (4/4, slot = 4*(tiempo-1)+{0,e=1,&=2,a=3}). HO = hi-hat abierto.",
+ "2": {
+  "hands": {
+   "0": [
+    "SD"
+   ],
+   "2": [
+    "HO"
+   ],
+   "4": [
+    "HT",
+    "MT"
+   ],
+   "6": [
+    "HO"
+   ],
+   "8": [
+    "SD"
+   ],
+   "9": [
+    "HT"
+   ],
+   "10": [
+    "MT"
+   ],
+   "12": [
+    "SD"
+   ],
+   "13": [
+    "HT"
+   ],
+   "14": [
+    "MT"
+   ]
+  },
+  "feet": {
+   "2": [
+    "BD"
+   ],
+   "6": [
+    "BD"
+   ],
+   "11": [
+    "BD"
+   ],
+   "15": [
+    "BD"
+   ]
+  },
+  "conf": "alta",
+  "src": "user"
+ },
+ "3": {
+  "hands": {
+   "0": [
+    "CR"
+   ]
+  },
+  "feet": {
+   "0": [
+    "BD"
+   ]
+  },
+  "conf": "media",
+  "src": "auto (crash de llegada; redoblante con crash = falso)"
+ },
+ "5": {
+  "hands": {
+   "0": [
+    "FT"
+   ],
+   "1": [
+    "CR"
+   ],
+   "3": [
+    "FT"
+   ],
+   "4": [
+    "CR"
+   ]
+  },
+  "feet": {
+   "1": [
+    "BD"
+   ],
+   "4": [
+    "BD"
+   ]
+  },
+  "conf": "alta",
+  "src": "user: los 3 cortes son iguales"
+ },
+ "7": {
+  "hands": {
+   "0": [
+    "FT"
+   ],
+   "1": [
+    "CR"
+   ],
+   "3": [
+    "FT"
+   ],
+   "4": [
+    "CR"
+   ]
+  },
+  "feet": {
+   "1": [
+    "BD"
+   ],
+   "4": [
+    "BD"
+   ]
+  },
+  "conf": "alta",
+  "src": "user: los 3 cortes son iguales"
+ },
+ "9": {
+  "hands": {
+   "0": [
+    "FT"
+   ],
+   "1": [
+    "CR"
+   ],
+   "3": [
+    "FT"
+   ],
+   "4": [
+    "CR"
+   ]
+  },
+  "feet": {
+   "1": [
+    "BD"
+   ],
+   "4": [
+    "BD"
+   ]
+  },
+  "conf": "alta",
+  "src": "user: los 3 cortes son iguales"
+ },
+ "10": {
+  "hands": {
+   "0": [
+    "CR",
+    "SD"
+   ],
+   "4": [
+    "SD"
+   ],
+   "6": [
+    "SD"
+   ],
+   "7": [
+    "SD"
+   ],
+   "8": [
+    "SD"
+   ],
+   "9": [
+    "SD"
+   ],
+   "10": [
+    "SD"
+   ],
+   "11": [
+    "HT"
+   ],
+   "12": [
+    "FT"
+   ],
+   "14": [
+    "SD",
+    "CR"
+   ]
+  },
+  "feet": {
+   "3": [
+    "BD"
+   ],
+   "13": [
+    "BD"
+   ]
+  },
+  "conf": "alta",
+  "src": "user"
+ },
+ "59": {
+  "hands": {
+   "0": [
+    "FT"
+   ],
+   "1": [
+    "CR"
+   ],
+   "3": [
+    "FT"
+   ],
+   "4": [
+    "CR"
+   ]
+  },
+  "feet": {
+   "1": [
+    "BD"
+   ],
+   "4": [
+    "BD"
+   ]
+  },
+  "conf": "alta",
+  "src": "user: cortes del break iguales a los de la intro"
+ },
+ "61": {
+  "hands": {
+   "0": [
+    "FT"
+   ],
+   "1": [
+    "CR"
+   ],
+   "3": [
+    "FT"
+   ],
+   "4": [
+    "CR"
+   ]
+  },
+  "feet": {
+   "1": [
+    "BD"
+   ],
+   "4": [
+    "BD"
+   ]
+  },
+  "conf": "alta",
+  "src": "user: cortes del break iguales a los de la intro"
+ },
+ "26": {
+  "hands": {
+   "10": [
+    "HH"
+   ],
+   "14": [
+    "HH"
+   ]
+  },
+  "feet": {
+   "10": [
+    "BD"
+   ],
+   "14": [
+    "BD"
+   ]
+  },
+  "conf": "alta",
+  "src": "user: corte antes del coro, solo 3& y 4& con bombo + HH cerrado"
+ },
+ "57": {
+  "hands": {
+   "0": [
+    "FT"
+   ],
+   "1": [
+    "CR"
+   ],
+   "3": [
+    "FT"
+   ],
+   "4": [
+    "CR"
+   ]
+  },
+  "feet": {
+   "1": [
+    "BD"
+   ],
+   "4": [
+    "BD"
+   ]
+  },
+  "conf": "alta",
+  "src": "user: cortes del break iguales a los de la intro"
+ },
+ "81": {
+  "hands": {
+   "0": [
+    "FT"
+   ],
+   "1": [
+    "CR"
+   ],
+   "3": [
+    "FT"
+   ],
+   "4": [
+    "CR"
+   ]
+  },
+  "feet": {
+   "1": [
+    "BD"
+   ],
+   "4": [
+    "BD"
+   ]
+  },
+  "conf": "alta",
+  "src": "user: termina con el corte de la intro (una vez)"
+ }
+}
