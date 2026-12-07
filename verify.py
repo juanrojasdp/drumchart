@@ -98,5 +98,6 @@ def count_from_mei(mei_text):
         if r: out.append([r.group(1), 0])
         mr = re.search(r'multiRpt[^>]*num="(\d+)"', x); ms = re.search(r'multiRest[^>]*num="(\d+)"', x)
         n = int(mr.group(1)) if mr else int(ms.group(1)) if ms else 1
+        if not out: out.append(['(antes de la 1ª sección)', 0])
         out[-1][1] += n; tot += n
     return tot, [tuple(o) for o in out]

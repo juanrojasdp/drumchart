@@ -388,3 +388,17 @@ sin inventar. Ojo: crushcrushcrush se corrigió sobre la salida del motor v2 →
   3. Bombos sobrantes en semicorcheas débiles (Prófugos, R U Mine): pendiente.
 - **Confianza v2 en canciones reales**: R U Mine predice 4 % y acierta 4 %; Prófugos predice 13 % / real 27 %; crush 11 % /
   real 48 %. Es conservadora en batería real (mejor que prometer de más); falta más canciones reales para recalibrar.
+
+## Rosanna (Toto) — primera pasada, motor v2 (6 dic 2026)
+- **Shuffle a medio tiempo**: los golpes caen en 6 posiciones por pulso a ♩≈83 → tresillos de corchea a ♩≈166.
+  Beat This marcó compases de 4 pulsos a 83 con compases "de 2 pulsos" intercalados: eran frases de número impar de compases
+  en 4/4 a 166. Con compases de 2 pulsos (medio tiempo) la rejilla queda pareja: 227 compases, y el redoblante confirma la
+  fase (en el 3 en estrofas, en 2 y 4 en coros). Lección: si aparecen muchos compases "cortos" de exactamente medio compás,
+  probar el nivel métrico siguiente antes de aceptar cambios de compás.
+- **Escritura ternaria (`builder_t.py`)**: 12/8 = BarSpec(sub=24, group=6) con golpes en casillas pares; la anacrusa de
+  medio compás en 6/8 (`Score.m(..., pre='<scoreDef meter.count=.../>')` para cambios de compás).
+- **Notas fantasma**: medir la activación DEL REDOBLANTE (no la del instante) contra el percentil 75 del redoblante;
+  fantasma < 0.72×. En Rosanna: tiempo fuerte 0.88, posiciones del medio del tresillo 0.44-0.60.
+- **Hi-hat semiabierto**: el detector de apertura marcaba 'abierto' en casi todo el shuffle → `unify_hihat`: si ≥ 40 % de
+  la sección suena abierto, se escribe HH con texto "HH semiabierto" (misma lección de Prófugos).
+- Variaciones de bombo se escriben pero no se rotulan "fill"; "fill" solo con ≥ 2 golpes de mano extra.

@@ -20,7 +20,7 @@ class Score:
         self.per_system, self.count = per_system, 0
         self.spp, self.sys_count = systems_per_page, 0
 
-    def m(self, layers, ctrl='', left=None, right=None, sb=False):
+    def m(self, layers, ctrl='', left=None, right=None, sb=False, pre=''):
         a = (f' left="{left}"' if left else '') + (f' right="{right}"' if right else '')
         if self.per_system and not sb and self.count >= self.per_system: sb = True
         brk = ''
@@ -31,7 +31,7 @@ class Score:
             else:
                 brk = '<sb/>'
         self.count += 1
-        self.body.append(brk + f'<measure{a}><staff n="1">{layers}</staff>{ctrl}</measure>')
+        self.body.append(brk + pre + f'<measure{a}><staff n="1">{layers}</staff>{ctrl}</measure>')   # pre: p. ej. <scoreDef meter.count="6" .../> (cambio de compás)
 
     def bar(self, spec, ctrl='', times=1, **kw):
         self.m(bar_layers(spec), ctrl, **kw); self.X += [spec] * times
