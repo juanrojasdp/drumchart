@@ -3,7 +3,7 @@ Licencia CC BY-NC-SA 4.0 (uso no comercial). Clases: BD, SD, TT, HH, CY (platill
 import numpy as np, librosa, onnxruntime as ort
 MODEL = '/home/claude/models/adtof/adtof_frame_rnn.onnx'
 ORDER = ['BD', 'SD', 'TT', 'HH', 'CY']
-THR = {'BD': 0.22, 'SD': 0.24, 'TT': 0.32, 'HH': 0.22, 'CY': 0.30}
+THR = {'BD': 0.22, 'SD': 0.24, 'TT': 0.32, 'HH': 0.16, 'CY': 0.30}   # HH 0.22→0.16: mejora en canciones reales (R U Mine, Prófugos) y en Slakh
 _S = None
 
 

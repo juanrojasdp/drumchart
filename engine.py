@@ -129,3 +129,22 @@ def kick_under_toms(ev, downs, win=4, share=0.8, sub=16):
             if nb and np.mean([s in B[j] for j in nb]) >= share:
                 add.append(downs[i] + s * (downs[i + 1] - downs[i]) / sub)
     out = dict(ev); out['BD'] = np.sort(np.r_[np.asarray(ev['BD']), add]); return out, len(add)
+
+
+def cymbal_runs_to_hihat(ev, min_run=4, tol=0.12):
+    """lección (R U Mine, banco real): ADTOF mete el hi-hat ABIERTO en la clase 'platillo'. Un crash es un golpe aislado
+    (o pocos); una serie regular de 'platillos' (≥ min_run golpes con el mismo intervalo, ±tol) es hi-hat abierto (o ride).
+    Esos golpes pasan a 'HO'."""
+    cr = [i for i, e in enumerate(ev) if 'CR' in e['inst']]
+    t = np.array([ev[i]['t'] for i in cr])
+    mark = np.zeros(len(cr), bool)
+    i = 0
+    while i < len(cr) - 1:
+        j = i + 1; d0 = t[j] - t[i]
+        while j + 1 < len(cr) and abs((t[j + 1] - t[j]) - d0) <= tol * d0: j += 1
+        if j - i + 1 >= min_run and d0 < 1.0: mark[i:j + 1] = True
+        i = j if j > i + 1 else i + 1
+    for k, ok in zip(cr, mark):
+        if ok:
+            ev[k]['inst'] = sorted(set(['HO' if x == 'CR' else x for x in ev[k]['inst']]))
+    return ev, int(mark.sum())

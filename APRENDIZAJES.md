@@ -371,3 +371,20 @@ Juan: "casi todos los fills están correctos y los ritmos también". Errores y r
 - Confianza v2 final: 142 073 compases de 1411 canciones; validación en 471 canciones separadas → AUC 0.854,
   error medio por canción 9.1 puntos. Modelo en `conf2_model.json`.
 - Siguiente: canciones reales corregidas por Juan para hi-hat abierto, ride/crash, toms y recalibrar la confianza.
+
+## Banco REAL: motor v2 sin correcciones contra las partituras finales de Juan (6 dic 2026)
+Referencias utilizables: R U Mine (81), Prófugos (178), crushcrushcrush (107). Afuera y Mi Generación quedaron fuera: su
+partitura final y la rejilla guardada no tienen el mismo número de compases (289 vs 149; 153 vs 163) y no se pueden alinear
+sin inventar. Ojo: crushcrushcrush se corrigió sobre la salida del motor v2 → su medición sale optimista.
+- **Conteo: exacto en las 3** (81/81, 178/178, 107/107); "unos" F 0.97 / 0.99 / 1.00.
+- Golpes (F por posición de semicorchea): BD .87/.85/.97, SD .79/.89/.98, toms .40/.35/.67, platillos .30/.17/.91.
+- Errores sistemáticos encontrados:
+  1. **Hi-hat abierto clasificado como platillo** (R U Mine: 150 golpes). Una serie regular de "platillos" puede ser hi-hat
+     abierto (R U Mine) o crash cabalgado (coros de crushcrushcrush): ni la regularidad ni el centroide ni la caída los separan
+     entre canciones (en R U Mine el HO cae más que el crash; en crush el crash cae más que ese HO). `cymbal_runs_to_hihat`
+     queda disponible pero apagada; la partitura debe marcar esas series para que el músico confirme.
+  2. **Semicorcheas suaves del hi-hat perdidas** (Prófugos, "e" y "a"): umbral HH 0.22 → 0.16 (mejora R U Mine .51→.56,
+     Prófugos .93→.95, Slakh .55→.57; crush .93→.92).
+  3. Bombos sobrantes en semicorcheas débiles (Prófugos, R U Mine): pendiente.
+- **Confianza v2 en canciones reales**: R U Mine predice 4 % y acierta 4 %; Prófugos predice 13 % / real 27 %; crush 11 % /
+  real 48 %. Es conservadora en batería real (mejor que prometer de más); falta más canciones reales para recalibrar.
