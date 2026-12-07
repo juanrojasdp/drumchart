@@ -29,3 +29,7 @@ Se descargan a `/home/claude/models/` (rutas configurables en `adtof.py` y `beat
 
 ## Dependencias
 `numpy scipy librosa onnxruntime pretty_midi mir_eval verovio scikit-learn` + `rsvg-convert` y `qpdf` para el PDF.
+
+## Licencia
+El código de este repositorio está bajo licencia [MIT](LICENSE). Los modelos que usa se distribuyen aparte con sus propias
+licencias (ADTOF: CC BY-NC-SA 4.0, solo uso no comercial; Beat This!: MIT).
